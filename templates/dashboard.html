@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Email-to-Action Agent — Audit Dashboard</title>
+<style>
+  :root {
+    --invoice: #2563eb; --payment: #d97706; --dispute: #dc2626;
+    --spam: #6b7280; --ambiguous: #7c3aed;
+  }
+  body { font-family: -apple-system, Segoe UI, Roboto, sans-serif; background:#f7f7fa; margin:0; padding:24px; color:#1f2937; }
+  h1 { font-size: 22px; margin-bottom: 4px; }
+  .sub { color:#6b7280; margin-bottom: 20px; font-size: 14px; }
+  .summary { display:flex; gap:12px; margin-bottom: 20px; flex-wrap: wrap; }
+  .stat { background:white; border-radius:10px; padding:12px 18px; box-shadow:0 1px 3px rgba(0,0,0,.08); min-width:120px; }
+  .stat .num { font-size:22px; font-weight:700; }
+  .stat .label { font-size:12px; color:#6b7280; text-transform:uppercase; letter-spacing:.03em; }
+  table { width:100%; border-collapse: collapse; background:white; border-radius:10px; overflow:hidden; box-shadow:0 1px 3px rgba(0,0,0,.08); }
+  th, td { text-align:left; padding:10px 12px; font-size:13px; border-bottom:1px solid #eee; vertical-align: top; }
+  th { background:#f3f4f6; text-transform:uppercase; font-size:11px; letter-spacing:.04em; color:#4b5563; }
+  .badge { display:inline-block; padding:3px 9px; border-radius:999px; font-size:11px; font-weight:600; color:white; }
+  .invoice_submission { background: var(--invoice); }
+  .payment_query { background: var(--payment); }
+  .dispute { background: var(--dispute); }
+  .spam { background: var(--spam); }
+  .ambiguous { background: var(--ambiguous); }
+  .conf { font-variant-numeric: tabular-nums; color:#374151; }
+  .reasoning { max-width: 320px; color:#4b5563; }
+  .action { font-weight:600; }
+  .rerun { display:inline-block; margin-bottom:16px; background:#111827; color:white; padding:8px 14px; border-radius:8px; text-decoration:none; font-size:13px; }
+</style>
+</head>
+<body>
+  <h1>Autonomous Email-to-Action Agent</h1>
+  <div class="sub">Classify → Act → Audit. Every row below is a real pipeline run over the mock inbox.</div>
+
+  <a class="rerun" href="/run">↻ Re-run pipeline on inbox</a>
+
+  <div class="summary">
+    {% for intent, count in counts.items() %}
+    <div class="stat">
+      <div class="num">{{ count }}</div>
+      <div class="label">{{ intent.replace('_', ' ') }}</div>
+    </div>
+    {% endfor %}
+  </div>
+
+  <table>
+    <tr>
+      <th>Email</th>
+      <th>Sender</th>
+      <th>Intent</th>
+      <th>Confidence</th>
+      <th>Reasoning</th>
+      <th>Action Taken</th>
+    </tr>
+    {% for r in records %}
+    <tr>
+      <td><strong>{{ r.email_id }}</strong><br>{{ r.subject }}</td>
+      <td>{{ r.sender }}</td>
+      <td><span class="badge {{ r.intent }}">{{ r.intent.replace('_', ' ') }}</span></td>
+      <td class="conf">{{ (r.confidence * 100) | round(0, 'floor') | int }}%</td>
+      <td class="reasoning">{{ r.reasoning }}</td>
+      <td>
+        <div class="action">{{ r.action.replace('_', ' ') }}</div>
+        <div style="color:#6b7280; margin-top:2px;">{{ r.action_summary }}</div>
+      </td>
+    </tr>
+    {% endfor %}
+  </table>
+</body>
+</html>

@@ -1,0 +1,107 @@
+[
+  {
+    "id": "E001",
+    "sender": "vendor.ops@brightsteel.com",
+    "subject": "Invoice #INV-4521 for PO-2291",
+    "body": "Hi team, please find attached invoice INV-4521 for purchase order PO-2291, amount $12,450.00, due in 30 days. Let us know if you need anything else.",
+    "timestamp": "2026-08-20T09:12:00"
+  },
+  {
+    "id": "E002",
+    "sender": "accounts@globalparts.co",
+    "subject": "Status of payment for INV-3390",
+    "body": "Hello, we submitted invoice INV-3390 three weeks ago and have not received payment yet. Could you confirm the expected payment date?",
+    "timestamp": "2026-08-20T10:03:00"
+  },
+  {
+    "id": "E003",
+    "sender": "billing@northline-logistics.com",
+    "subject": "Disputed charge on invoice INV-2287",
+    "body": "We are disputing the freight surcharge of $840 added to invoice INV-2287. Our contract states surcharges only apply above 500kg shipments, and this shipment was 320kg. Please review and correct.",
+    "timestamp": "2026-08-20T10:45:00"
+  },
+  {
+    "id": "E004",
+    "sender": "winner-notify@free-prizes-now.biz",
+    "subject": "YOU HAVE WON $1,000,000 CLAIM NOW!!!",
+    "body": "Congratulations! You have been selected to receive $1,000,000. Click here immediately to claim your prize before it expires!",
+    "timestamp": "2026-08-20T11:02:00"
+  },
+  {
+    "id": "E005",
+    "sender": "finance@rapidcomponents.com",
+    "subject": "New invoice attached - INV-5510",
+    "body": "Please process attached invoice INV-5510 for PO-2299. Total: $3,220.00. Payment terms net 45.",
+    "timestamp": "2026-08-20T11:30:00"
+  },
+  {
+    "id": "E006",
+    "sender": "ap@steelworks-supply.com",
+    "subject": "Following up - unpaid invoice INV-1187",
+    "body": "This is our second follow-up regarding invoice INV-1187, submitted over 60 days ago. Please advise on payment status as this is now overdue.",
+    "timestamp": "2026-08-20T12:15:00"
+  },
+  {
+    "id": "E007",
+    "sender": "claims@ferrousdynamics.com",
+    "subject": "Incorrect quantity billed - INV-2299",
+    "body": "We received 80 units but were billed for 100 units on invoice INV-2299. We dispute the quantity discrepancy and request a corrected invoice.",
+    "timestamp": "2026-08-20T13:00:00"
+  },
+  {
+    "id": "E008",
+    "sender": "promo@luxury-watches-deal.ru",
+    "subject": "50% OFF luxury watches - today only!",
+    "body": "Huge discounts on premium watches. Limited stock. Buy now before the offer ends tonight!",
+    "timestamp": "2026-08-20T13:20:00"
+  },
+  {
+    "id": "E009",
+    "sender": "ops.manager@brightsteel.com",
+    "subject": "Re: INV-4521 - also, when will payment for INV-4400 go through?",
+    "body": "Following up on the invoice we sent (INV-4521), attached again for reference. Separately, we're also still waiting on payment confirmation for an older invoice, INV-4400, from last month. Could you check on both?",
+    "timestamp": "2026-08-20T14:05:00"
+  },
+  {
+    "id": "E010",
+    "sender": "procurement@omega-machining.com",
+    "subject": "PO-2305 invoice submission",
+    "body": "Attached is invoice INV-5601 corresponding to PO-2305. Please confirm receipt.",
+    "timestamp": "2026-08-20T14:40:00"
+  },
+  {
+    "id": "E011",
+    "sender": "info@random-newsletter.com",
+    "subject": "Your weekly industry digest",
+    "body": "Here is your weekly roundup of manufacturing news and trends. Unsubscribe anytime.",
+    "timestamp": "2026-08-20T15:00:00"
+  },
+  {
+    "id": "E012",
+    "sender": "legal@ferrousdynamics.com",
+    "subject": "Formal dispute notice - contract terms violation on INV-2299",
+    "body": "Further to our earlier email, we are escalating the quantity discrepancy on INV-2299 as a formal dispute and may involve our legal counsel if unresolved within 10 business days.",
+    "timestamp": "2026-08-20T15:30:00"
+  },
+  {
+    "id": "E013",
+    "sender": "hr-notify@brightsteel.com",
+    "subject": "Reminder: submit your timesheet",
+    "body": "This is a reminder to submit your timesheet for the current pay period by Friday.",
+    "timestamp": "2026-08-20T16:00:00"
+  },
+  {
+    "id": "E014",
+    "sender": "accounts@globalparts.co",
+    "subject": "question",
+    "body": "hey can you check on that thing we talked about last week regarding the payment? not sure if it went through or if there's an issue on your end, let me know",
+    "timestamp": "2026-08-20T16:20:00"
+  },
+  {
+    "id": "E015",
+    "sender": "billing@steelworks-supply.com",
+    "subject": "Invoice INV-6002 + urgent payment overdue INV-1187",
+    "body": "Please find new invoice INV-6002 attached for PO-2310. Also flagging again that INV-1187 remains unpaid and is now significantly overdue - please treat as urgent.",
+    "timestamp": "2026-08-20T17:00:00"
+  }
+]
